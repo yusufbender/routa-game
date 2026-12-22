@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{title}}</title>
+<meta name="description" content="{{desc}}">
+<meta name="theme-color" content="#0a4fae">
+<link rel="canonical" href="{{url}}">
+<link rel="alternate" hreflang="tr" href="https://yusufbender.github.io/routa-beta/">
+<link rel="alternate" hreflang="en" href="https://yusufbender.github.io/routa-beta/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Routa">
+<meta property="og:locale" content="{{locale}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{desc}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:image" content="https://yusufbender.github.io/routa-beta/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{root}}media/icon.png">
+<link rel="apple-touch-icon" href="{{root}}media/icon.png">
+<link rel="preload" href="{{root}}media/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{root}}style.css">
+</head>
+<body>
+<section class="hero" id="top">
+  <picture><source media="(min-width:800px)" srcset="{{root}}media/hero-wide.webp"><img class="fill" src="{{root}}media/hero-tall.webp" alt="" fetchpriority="high"></picture>
+  <video class="fill" muted loop playsinline preload="none" data-src="{{root}}media/hero-tall.mp4" data-wide="{{root}}media/hero-wide.mp4" aria-label="{{hero_alt}}"></video>
+  <nav><a class="lang" href="{{other_url}}" data-lang="{{other}}" lang="{{other}}" hreflang="{{other}}">{{other_name}}</a></nav>
+  <div class="pitch">
+    <img class="logo" src="{{root}}media/logo.webp" alt="Routa" width="640" height="297">
+    <h1>{{h1}}</h1>
+    <p>{{sub}}</p>
+  </div>
+  <div class="act">
+    <a class="cta" data-pos="hero" href="{{play}}">{{cta}}</a>
+    <small>{{note}}</small>
+  </div>
+  <button class="motion" type="button" data-on="{{motion_on}}" data-off="{{motion_off}}">{{motion_on}}</button>
+</section>
+
+<main>
+<section class="flow wrap">
+  <h2>{{flow_h}}</h2>
+  <div class="flowgrid">
+    <video muted loop playsinline preload="none" poster="{{root}}media/play-{{lang}}.webp" data-src="{{root}}media/play-{{lang}}.mp4" width="1280" height="720" aria-label="{{flow_h}}"></video>
+    <ol>
+      <li><button type="button" data-t="0">{{s1}}</button></li>
+      <li><button type="button" data-t="6.3">{{s2}}</button></li>
+      <li><button type="button" data-t="11.7">{{s3}}</button></li>
+      <li><button type="button" data-t="15.2">{{s4}}</button></li>
+    </ol>
+  </div>
+</section>
+
+<section class="fleet">
+  <div class="wrap"><h2>{{fleet_h}}</h2><p>{{fleet_p}}</p></div>
+  <ul class="road" tabindex="0" aria-label="{{fleet_h}}">
+{{trucks}}
+  </ul>
+  <div class="wrap mid"><a class="cta" data-pos="fleet" href="{{play}}">{{cta_short}}</a></div>
+</section>
+
+<section class="island wrap">
+  <h2>{{island_h}}</h2>
+  <div class="tiles">
+    <figure><video muted loop playsinline preload="none" poster="{{root}}media/city.webp" data-src="{{root}}media/city.mp4" width="640" height="800" aria-label="{{t1}}"></video><figcaption>{{t1}}</figcaption></figure>
+    <figure><video muted loop playsinline preload="none" poster="{{root}}media/factory.webp" data-src="{{root}}media/factory.mp4" width="640" height="800" aria-label="{{t2}}"></video><figcaption>{{t2}}</figcaption></figure>
+    <figure><video muted loop playsinline preload="none" poster="{{root}}media/port.webp" data-src="{{root}}media/port.mp4" width="640" height="800" aria-label="{{t3}}"></video><figcaption>{{t3}}</figcaption></figure>
+  </div>
+</section>
+
+<section class="night">
+  <video class="fill" muted loop playsinline preload="none" poster="{{root}}media/night.webp" data-src="{{root}}media/night.mp4" aria-label="{{night_h}}"></video>
+  <h2>{{night_h}}</h2>
+</section>
+
+<section class="shots">
+  <div class="wrap"><h2>{{shots_h}}</h2></div>
+  <div class="strip" tabindex="0" aria-label="{{shots_h}}">
+{{shots}}
+  </div>
+</section>
+
+<section class="end">
+  <img src="{{root}}media/trucks/minik.webp" alt="Pip" width="440" height="324" loading="lazy">
+  <h2>{{end_h}}</h2>
+  <a class="cta" data-pos="end" href="{{play}}">{{cta}}</a>
+  <small>{{note}}</small>
+</section>
+</main>
+
+<footer class="wrap">
+  <span>© BenderEdge</span>
+  <a href="{{privacy}}">{{f_priv}}</a>
+  <a href="https://yusufbender.github.io/routa-legal/data-deletion.html">{{f_del}}</a>
+  <a href="mailto:benderedge.app@gmail.com">{{f_sup}}</a>
+</footer>
+<div class="bar"><img src="{{root}}media/icon.png" alt="" width="44" height="44"><b>Routa</b><a class="cta" data-pos="bar" href="{{play}}">{{cta_short}}</a></div>
+<script src="{{root}}page.js" defer></script>
+</body>
+</html>

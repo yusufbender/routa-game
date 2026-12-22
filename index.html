@@ -1,78 +1,118 @@
 <!doctype html>
 <html lang="tr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f3ed">
-  <meta name="description" content="Routa'da kendi adanı geliştir, üretim zincirlerini kur ve taşıma ağını yönet. Şimdi Google Play'de.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Routa — Adanı kur, lojistiğini yönet">
-  <meta property="og:description" content="Üretim tesisleri kur, siparişleri taşı ve adanı büyüt.">
-  <meta property="og:url" content="https://yusufbender.github.io/routa-beta/">
-  <title>Routa — Adanı kur, lojistiğini yönet</title>
-  <style>
-    :root{color-scheme:light;--paper:#f5f3ed;--ink:#203149;--muted:#697585;--orange:#ef8b3d;--line:#e1ded5;--white:#fffefa}
-    *{box-sizing:border-box}
-    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
-    .wrap{width:min(100% - 40px,900px);margin:auto}
-    header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
-    .brand{font-size:13px;font-weight:850;letter-spacing:2px}.platform{font-size:12px;color:var(--muted)}
-    main{padding:48px 0 60px}
-    .hero{text-align:center;padding:8px 0 42px}
-    .logo{display:block;width:min(100%,480px);height:auto;margin:0 auto 25px;object-fit:contain;image-rendering:auto}
-    h1{margin:0;font-size:clamp(34px,6vw,52px);line-height:1.08;letter-spacing:-2px;font-weight:850}
-    .lead{max-width:590px;margin:17px auto 25px;color:var(--muted);font-size:17px}
-    .cta{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 25px;border-radius:9px;background:var(--orange);color:#241b14;text-decoration:none;font-weight:800;transition:transform .15s,background .15s}
-    .cta:hover{background:#f39b55;transform:translateY(-1px)}
-    .availability{margin:10px 0 0;font-size:12px;color:var(--muted)}
-    .intro{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:31px 0 34px}
-    .intro h2{margin:0 0 8px;font-size:24px;letter-spacing:-.6px}
-    .intro>p{max-width:680px;margin:0;color:var(--muted)}
-    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:27px}
-    .feature{padding:0 22px;border-left:1px solid var(--line)}
-    .feature:first-child{padding-left:0;border-left:0}
-    .feature:last-child{padding-right:0}
-    .feature b{display:block;font-size:15px;margin-bottom:5px}
-    .feature p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
-    .bottom{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:28px 0 0}
-    .bottom p{margin:0;color:var(--muted);font-size:14px}
-    footer{display:flex;justify-content:space-between;gap:15px;padding:18px 0 26px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
-    footer a{color:inherit;text-decoration:none}
-    @media(max-width:600px){.wrap{width:calc(100% - 32px)}header{height:64px}.platform{font-size:11px}main{padding:35px 0 42px}.logo{width:min(100%,420px);margin-bottom:20px}h1{letter-spacing:-1.3px}.lead{font-size:15px;margin:14px auto 21px}.intro{padding:25px 0 27px}.intro h2{font-size:21px}.features{grid-template-columns:1fr;gap:17px}.feature,.feature:first-child,.feature:last-child{padding:0;border:0}.feature b{margin-bottom:2px}.bottom{align-items:flex-start;flex-direction:column;gap:14px}.bottom .cta{width:100%}footer{flex-direction:column}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Routa: Kamyon Filonu Kur, Adanı Büyüt</title>
+<meta name="description" content="Minik bir kamyonla başla, siparişleri taşı, köyleri şehre dönüştür. Google Play'de ücretsiz.">
+<meta name="theme-color" content="#0a4fae">
+<link rel="canonical" href="https://yusufbender.github.io/routa-beta/">
+<link rel="alternate" hreflang="tr" href="https://yusufbender.github.io/routa-beta/">
+<link rel="alternate" hreflang="en" href="https://yusufbender.github.io/routa-beta/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Routa">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Routa: Kamyon Filonu Kur, Adanı Büyüt">
+<meta property="og:description" content="Minik bir kamyonla başla, siparişleri taşı, köyleri şehre dönüştür. Google Play'de ücretsiz.">
+<meta property="og:url" content="https://yusufbender.github.io/routa-beta/">
+<meta property="og:image" content="https://yusufbender.github.io/routa-beta/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/icon.png">
+<link rel="apple-touch-icon" href="media/icon.png">
+<link rel="preload" href="media/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="wrap">
-    <header><div class="brand">BENDEREDGE</div><div class="platform">Android oyunu</div></header>
-    <main>
-      <section class="hero">
-        <img class="logo" id="routa-logo" alt="Routa" width="1024" height="360">
-        <h1>Adanı kur, lojistiğini yönet.</h1>
-        <p class="lead">Küçük bir adadan büyük bir ticaret ağına uzanan yolculuğa çık. Üretim tesislerini kur, siparişleri planla ve araç filonu büyüt.</p>
-        <a class="cta" href="https://play.google.com/store/apps/details?id=com.benderedge.routa&amp;utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=routa_bio">Google Play'den indir</a>
-        <p class="availability">Android telefon ve tabletler için</p>
-      </section>
-      <section class="intro">
-        <h2>Her teslimat yeni bir adım.</h2>
-        <p>Adandaki üretimi ve taşımayı birlikte yönet. Şehirler büyüdükçe siparişler artar; doğru araçları seç, kaynaklarını verimli kullan ve gelişimini sürdür.</p>
-        <div class="features">
-          <div class="feature"><b>Üretim zincirleri</b><p>Tesislerini kur, ürünlerini hazırla ve ekonomini geliştir.</p></div>
-          <div class="feature"><b>Akıllı lojistik</b><p>Siparişlere uygun araçları seç, taşıma ağını düzenle.</p></div>
-          <div class="feature"><b>Adanı genişlet</b><p>Yeni alanlar aç, artan ihtiyaçlara göre büyü.</p></div>
-        </div>
-      </section>
-      <section class="bottom">
-        <p>Rotanı belirle. Adanı büyüt. Routa'da yerini al.</p>
-        <a class="cta" href="https://play.google.com/store/apps/details?id=com.benderedge.routa&amp;utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=routa_bio">Oyunu indir</a>
-      </section>
-    </main>
-    <footer><span>© BenderEdge · Routa</span><a href="mailto:benderedge.app@gmail.com">Destek</a></footer>
+<section class="hero" id="top">
+  <picture><source media="(min-width:800px)" srcset="media/hero-wide.webp"><img class="fill" src="media/hero-tall.webp" alt="" fetchpriority="high"></picture>
+  <video class="fill" muted loop playsinline preload="none" data-src="media/hero-tall.mp4" data-wide="media/hero-wide.mp4" aria-label="Oyundan görüntü: küçük kamyon yerini gittikçe büyüyen kamyonlara bırakıyor, arkadaki köy şehre dönüşüyor"></video>
+  <nav><a class="lang" href="en/" data-lang="en" lang="en" hreflang="en">English</a></nav>
+  <div class="pitch">
+    <img class="logo" src="media/logo.webp" alt="Routa" width="640" height="297">
+    <h1>Minik bir kamyonla başla, dev bir filo kur.</h1>
+    <p>Siparişleri taşı, fabrikalar kur, köyleri şehre dönüştür.</p>
   </div>
-  <script>
-    fetch('./routa-logo.webp.b64')
-      .then(response => { if (!response.ok) throw new Error('Logo yüklenemedi'); return response.text(); })
-      .then(encoded => { document.getElementById('routa-logo').src = 'data:image/webp;base64,' + encoded.trim(); })
-      .catch(error => console.error('Routa logo:', error));
-  </script>
+  <div class="act">
+    <a class="cta" data-pos="hero" href="https://play.google.com/store/apps/details?id=com.benderedge.routa&amp;utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=routa_bio">Google Play'den ücretsiz indir</a>
+    <small>Android için. Reklam ve uygulama içi satın alma içerir.</small>
+  </div>
+  <button class="motion" type="button" data-on="Videoları durdur" data-off="Videoları oynat">Videoları durdur</button>
+</section>
+
+<main>
+<section class="flow wrap">
+  <h2>Oyun böyle akıyor</h2>
+  <div class="flowgrid">
+    <video muted loop playsinline preload="none" poster="media/play-tr.webp" data-src="media/play-tr.mp4" width="1280" height="720" aria-label="Oyun böyle akıyor"></video>
+    <ol>
+      <li><button type="button" data-t="0">Siparişi seç, kamyonu gönder</button></li>
+      <li><button type="button" data-t="6.3">Tesis kur, yolunu bağla</button></li>
+      <li><button type="button" data-t="11.7">Kamyonunu yolda izle</button></li>
+      <li><button type="button" data-t="15.2">Teslim et, seviye atla</button></li>
+    </ol>
+  </div>
+</section>
+
+<section class="fleet">
+  <div class="wrap"><h2>Filonla tanış</h2><p>Kamyonetten dev tıra, 40'tan fazla araç.</p></div>
+  <ul class="road" tabindex="0" aria-label="Filonla tanış">
+    <li><img src="media/trucks/minik.webp" alt="" width="440" height="324" loading="lazy"><b>Pip</b><span>Gıda</span></li>
+    <li><img src="media/trucks/kasa.webp" alt="" width="440" height="349" loading="lazy"><b>Toto</b><span>Gıda</span></li>
+    <li><img src="media/trucks/damper.webp" alt="" width="440" height="346" loading="lazy"><b>Rocky</b><span>Maden</span></li>
+    <li><img src="media/trucks/benny.webp" alt="" width="440" height="358" loading="lazy"><b>Benny</b><span>Gıda</span></li>
+    <li><img src="media/trucks/dolly.webp" alt="" width="440" height="374" loading="lazy"><b>Dolly</b><span>Sıvı</span></li>
+    <li><img src="media/trucks/packy.webp" alt="" width="440" height="431" loading="lazy"><b>Packy</b><span>Eşya</span></li>
+    <li><img src="media/trucks/breezy.webp" alt="" width="440" height="331" loading="lazy"><b>Breezy</b><span>Yolcu</span></li>
+    <li><img src="media/trucks/barley.webp" alt="" width="440" height="342" loading="lazy"><b>Barley</b><span>Çiftlik</span></li>
+    <li><img src="media/trucks/atlas.webp" alt="" width="440" height="328" loading="lazy"><b>Atlas</b><span>Gıda</span></li>
+    <li><img src="media/trucks/marlow.webp" alt="" width="440" height="363" loading="lazy"><b>Marlow</b><span>Gıda</span></li>
+    <li><img src="media/trucks/boulder.webp" alt="" width="440" height="330" loading="lazy"><b>Boulder</b><span>Maden</span></li>
+    <li><img src="media/trucks/colossus.webp" alt="" width="440" height="250" loading="lazy"><b>Kolos</b><span>Maden</span></li>
+  </ul>
+  <div class="wrap mid"><a class="cta" data-pos="fleet" href="https://play.google.com/store/apps/details?id=com.benderedge.routa&amp;utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=routa_bio">Ücretsiz indir</a></div>
+</section>
+
+<section class="island wrap">
+  <h2>Ada seninle büyür</h2>
+  <div class="tiles">
+    <figure><video muted loop playsinline preload="none" poster="media/city.webp" data-src="media/city.mp4" width="640" height="800" aria-label="Köyler kocaman şehirlere dönüşür"></video><figcaption>Köyler kocaman şehirlere dönüşür</figcaption></figure>
+    <figure><video muted loop playsinline preload="none" poster="media/factory.webp" data-src="media/factory.mp4" width="640" height="800" aria-label="Fabrikalar yeni ürünler üretir"></video><figcaption>Fabrikalar yeni ürünler üretir</figcaption></figure>
+    <figure><video muted loop playsinline preload="none" poster="media/port.webp" data-src="media/port.mp4" width="640" height="800" aria-label="Limandan gemiler yola çıkar"></video><figcaption>Limandan gemiler yola çıkar</figcaption></figure>
+  </div>
+</section>
+
+<section class="night">
+  <video class="fill" muted loop playsinline preload="none" poster="media/night.webp" data-src="media/night.mp4" aria-label="Gece olur, teslimat sürer."></video>
+  <h2>Gece olur, teslimat sürer.</h2>
+</section>
+
+<section class="shots">
+  <div class="wrap"><h2>Oyunun içinden</h2></div>
+  <div class="strip" tabindex="0" aria-label="Oyunun içinden">
+    <figure><img src="media/shots/map-tr.webp" alt="Adan" width="1280" height="720" loading="lazy"><figcaption>Adan</figcaption></figure>
+    <figure><img src="media/shots/send-tr.webp" alt="Rota kur" width="1280" height="720" loading="lazy"><figcaption>Rota kur</figcaption></figure>
+    <figure><img src="media/shots/garage-tr.webp" alt="Garaj" width="1280" height="720" loading="lazy"><figcaption>Garaj</figcaption></figure>
+    <figure><img src="media/shots/contracts-tr.webp" alt="Kontratlar" width="1280" height="720" loading="lazy"><figcaption>Kontratlar</figcaption></figure>
+  </div>
+</section>
+
+<section class="end">
+  <img src="media/trucks/minik.webp" alt="Pip" width="440" height="324" loading="lazy">
+  <h2>İlk kamyonun hazır.</h2>
+  <a class="cta" data-pos="end" href="https://play.google.com/store/apps/details?id=com.benderedge.routa&amp;utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=routa_bio">Google Play'den ücretsiz indir</a>
+  <small>Android için. Reklam ve uygulama içi satın alma içerir.</small>
+</section>
+</main>
+
+<footer class="wrap">
+  <span>© BenderEdge</span>
+  <a href="https://yusufbender.github.io/routa-legal/privacy-tr.html">Gizlilik</a>
+  <a href="https://yusufbender.github.io/routa-legal/data-deletion.html">Veri silme</a>
+  <a href="mailto:benderedge.app@gmail.com">Destek</a>
+</footer>
+<div class="bar"><img src="media/icon.png" alt="" width="44" height="44"><b>Routa</b><a class="cta" data-pos="bar" href="https://play.google.com/store/apps/details?id=com.benderedge.routa&amp;utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=routa_bio">Ücretsiz indir</a></div>
+<script src="page.js" defer></script>
 </body>
 </html>
