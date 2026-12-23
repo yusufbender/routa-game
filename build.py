@@ -4,7 +4,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 PLAY = ("https://play.google.com/store/apps/details?id=com.benderedge.routa"
         "&amp;utm_source=instagram&amp;utm_medium=social&amp;utm_campaign=routa_bio")
-BASE = "https://yusufbender.github.io/routa-beta/"
+BASE = "https://yusufbender.github.io/routa-game/"
 LEGAL = "https://yusufbender.github.io/routa-legal/"
 # dosya, ad, genişlik, yükseklik, yük (TR, EN)
 TRUCKS = [("minik", "Pip", 440, 324, "Gıda", "Food"), ("kasa", "Toto", 440, 349, "Gıda", "Food"),
