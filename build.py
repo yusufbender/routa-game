@@ -7,12 +7,12 @@ PLAY = ("https://play.google.com/store/apps/details?id=com.benderedge.routa"
 BASE = "https://yusufbender.github.io/routa-game/"
 LEGAL = "https://yusufbender.github.io/routa-legal/"
 # dosya, ad, genişlik, yükseklik, yük (TR, EN)
-TRUCKS = [("minik", "Pip", 440, 324, "Gıda", "Food"), ("kasa", "Toto", 440, 349, "Gıda", "Food"),
-          ("damper", "Rocky", 440, 346, "Maden", "Mining"), ("benny", "Benny", 440, 358, "Gıda", "Food"),
-          ("dolly", "Dolly", 440, 374, "Sıvı", "Liquid"), ("packy", "Packy", 440, 431, "Eşya", "Goods"),
-          ("breezy", "Breezy", 440, 331, "Yolcu", "Passengers"), ("barley", "Barley", 440, 342, "Çiftlik", "Farm"),
-          ("atlas", "Atlas", 440, 328, "Gıda", "Food"), ("marlow", "Marlow", 440, 363, "Gıda", "Food"),
-          ("boulder", "Boulder", 440, 330, "Maden", "Mining"), ("colossus", ("Kolos", "Colossus"), 440, 250, "Maden", "Mining")]
+TRUCKS = [("minik", "Pip", 440, 324, "Gıda", "Food"), ("kasa", "Toto", 440, 372, "Gıda", "Food"),
+          ("damper", "Rocky", 440, 346, "Maden", "Mining"), ("benny", "Benny", 440, 383, "Gıda", "Food"),
+          ("dolly", "Dolly", 440, 361, "Sıvı", "Liquid"), ("packy", "Packy", 440, 399, "Eşya", "Goods"),
+          ("breezy", "Breezy", 440, 330, "Yolcu", "Passengers"), ("barley", "Barley", 440, 347, "Çiftlik", "Farm"),
+          ("atlas", "Atlas", 440, 363, "Gıda", "Food"), ("kaptan", ("Kaptan", "Captain"), 440, 363, "Gıda", "Food"),
+          ("boulder", "Boulder", 440, 331, "Maden", "Mining"), ("colossus", ("Kolos", "Colossus"), 440, 290, "Maden", "Mining")]
 SHOTS = [("map", "Adan", "Your island"), ("send", "Rota kur", "Set a route"),
          ("garage", "Garaj", "Garage"), ("contracts", "Kontratlar", "Contracts")]
 
